@@ -95,11 +95,6 @@ export function Booking() {
             fontFamily: "Inter, sans-serif",
             padding: "16px",
             boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.5)",
-          },
-          descriptionStyle: {
-            color: "rgba(255,255,255,0.5)",
-            fontSize: "12px",
-            marginTop: "4px",
           }
         }}
       />
